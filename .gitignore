@@ -1,0 +1,10 @@
+*.blend1
+__pycache__/
+.cache/
+frames/
+crossing/
+first/
+shots/
+*.part.png
+*.temp.mp4
+*.log
