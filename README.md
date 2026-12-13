@@ -1,0 +1,2 @@
+# astra_video_studio
+astra_video_studio_temp
