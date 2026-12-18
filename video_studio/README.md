@@ -28,4 +28,4 @@
 
 [《追風過沙海》雙角色沙漠衝浪](projects/golden-wind/README.md)：布丁狗與北極熊的 48 秒短片、原創配樂與字幕、Blender 源檔。
 
-遊戲原型與後續開發請見 [gaming_studio](../gaming_studio/README.md)。
+遊戲原型與後續開發請見 [game_studio](../game_studio/README.md)。
