@@ -33,4 +33,13 @@
 
 ## 分類封存進度
 
-封存盤點中；以各子目錄最終清單與固定提交版本作為交接依據。
+### 已核對的分類交接
+
+| 內容 | 固定版本與文件 | 核對結果 |
+|---|---|---|
+| 3D 素材工作流程 | [asset-pipeline.md](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/blob/3451b9e1276356b52589f3bf563a2acc0f36bc913bcbb50447edb690a596ca1e/docs/handoff/dot3-20270101/asset-pipeline.md) · [asset-index.md](https://github.com/xdxd-lab/ChatGPT_Dots_Workspace/blob/3451b9e1276356b52589f3bf563a2acc0f36bc913bcbb50447edb690a596ca1e/docs/handoff/dot3-20270101/asset-index.md) | 205 個 Dot#3 版本，2,203 個檔案，逐一連結工作單；原件已在 3D_Assets |
+| 既有遊戲及研究 | [existing-games.md](https://github.com/xdxd-lab/astra_develop_studio/blob/ad3600d6004b6fb32b0c8afebf7599b9500f7d56/game_studio/archive/dot3-20270101/existing-games.md) | 8 個專案快照、18 個文件連結；萌獸鬥技場 16 個既有 Release 附件 |
+| 影片與動畫 | [影片交接](https://github.com/xdxd-lab/astra_develop_studio/blob/9840c91ae23a5b948cc5c7bda70fdf54cccf8ab3/video_studio/archive/dot3-20270101/README.md) · [51 個檔案清單](https://github.com/xdxd-lab/astra_develop_studio/blob/9840c91ae23a5b948cc5c7bda70fdf54cccf8ab3/video_studio/archive/dot3-20270101/inventory.json) | 71,470,279 bytes 現存影片、BLEND、腳本與素材 |
+| Teamwork | [既有影片發行與個人封存界線](https://github.com/xdxd-lab/astra_develop_studio/blob/519b47074785372c4948823c251a07197e5ef40c/video_studio/archive/dot3-20270101/teamwork.md) | 第二集已公開於原專案 Release，第一集完整媒體依原項目規範保持個人封存 |
+
+賽車原型與技術研究的補存仍在進行；以各子目錄最終清單及固定提交版本為準。
