@@ -42,4 +42,7 @@
 | 影片與動畫 | [影片交接](https://github.com/xdxd-lab/astra_develop_studio/blob/9840c91ae23a5b948cc5c7bda70fdf54cccf8ab3/video_studio/archive/dot3-20270101/README.md) · [51 個檔案清單](https://github.com/xdxd-lab/astra_develop_studio/blob/9840c91ae23a5b948cc5c7bda70fdf54cccf8ab3/video_studio/archive/dot3-20270101/inventory.json) | 71,470,279 bytes 現存影片、BLEND、腳本與素材 |
 | Teamwork | [既有影片發行與個人封存界線](https://github.com/xdxd-lab/astra_develop_studio/blob/519b47074785372c4948823c251a07197e5ef40c/video_studio/archive/dot3-20270101/teamwork.md) | 第二集已公開於原專案 Release，第一集完整媒體依原項目規範保持個人封存 |
 
-賽車原型與技術研究的補存仍在進行；以各子目錄最終清單及固定提交版本為準。
+| SkyPost 原創遊戲 | [完整原始版](https://github.com/xdxd-lab/astra_develop_studio/tree/abe1ef0372e45c02646803e8b86f14c93a893aa0/game_studio/archive/dot3-20270101/skypost) | HTML、PNG、ZIP、MP4 原件共 47,108,629 bytes；14 個 Git 檔，分段可無損還原 |
+| 技術研究 | [technical-research](https://github.com/xdxd-lab/astra_develop_studio/tree/f9cc113f05d81635c52a4b9a527569a2f3c289bd/docs/archive/dot3-20270101/technical-research) | CCGS 原始安全報告，Linux VMPal、Tart/Skydive、DOS 存檔研究筆記 |
+
+賽車原型的補存仍在進行；以各子目錄最終清單及固定提交版本為準。
