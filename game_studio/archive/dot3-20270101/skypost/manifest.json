@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "source_date": "2026-12-23",
+  "artifacts": [
+    {
+      "name": "SkyPost-Studio.zip",
+      "bytes": 15530830,
+      "sha256": "ac7c41256ed42d23e88954438f036915cfb1ea9b9ee8125058fbd29fdc7976e2",
+      "files": [
+        {
+          "path": "parts/SkyPost-Studio.zip.part-000",
+          "bytes": 4194288,
+          "git_blob_sha": "0d4e71b0192be7b129699b6ba888549c4e3ad214"
+        },
+        {
+          "path": "parts/SkyPost-Studio.zip.part-001",
+          "bytes": 4194288,
+          "git_blob_sha": "3ea015ded2f2505dcede3a8297c87fb8166c358f"
+        },
+        {
+          "path": "parts/SkyPost-Studio.zip.part-002",
+          "bytes": 4194288,
+          "git_blob_sha": "cd42f4e874facf1627c2e964ee8301ec59821535"
+        },
+        {
+          "path": "parts/SkyPost-Studio.zip.part-003",
+          "bytes": 2947966,
+          "git_blob_sha": "97d244c1969bb81858fd211d21b4a5d21b3e32af"
+        }
+      ]
+    },
+    {
+      "name": "SkyPost-Preview.mp4",
+      "bytes": 23474109,
+      "sha256": "f367c1157c95d9d1ec6ab46077e8a112f09094fffef27c8215af8595eaab36a5",
+      "files": [
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-000",
+          "bytes": 4194288,
+          "git_blob_sha": "90a39491a421b0c3e0b80edd034f3b1920554ded"
+        },
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-001",
+          "bytes": 4194288,
+          "git_blob_sha": "867a1acc2c6547f4dda13aa3df4256eb3f65648f"
+        },
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-002",
+          "bytes": 4194288,
+          "git_blob_sha": "c76ceaa63d3b85af8e76454d3a5a2e14c52c9901"
+        },
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-003",
+          "bytes": 4194288,
+          "git_blob_sha": "ee0b59bd261a26053ba8e5284016ba20eaed6b67"
+        },
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-004",
+          "bytes": 4194288,
+          "git_blob_sha": "3905b7f45f91c7e41821dbb46fe1d756c56dfdba"
+        },
+        {
+          "path": "parts/SkyPost-Preview.mp4.part-005",
+          "bytes": 2502669,
+          "git_blob_sha": "92d459d7b54ccfbd0db5757c9e2a1597fdb18193"
+        }
+      ]
+    },
+    {
+      "name": "SkyPost.html",
+      "bytes": 7293129,
+      "sha256": "ac85d6fa03b7ca47de51edda356654508d90ab574109560e77a86c66fabee20e",
+      "files": [
+        {
+          "path": "SkyPost.html",
+          "bytes": 7293129,
+          "git_blob_sha": "762c12a017aa027d81beb5ee602d66221241140b"
+        }
+      ]
+    },
+    {
+      "name": "SkyPost.png",
+      "bytes": 810561,
+      "sha256": "93eb79791392e0a1c4806b0f15ddae3e74886b448c0cdaa3a86a6d0fd0f67ed6",
+      "files": [
+        {
+          "path": "SkyPost.png",
+          "bytes": 810561,
+          "git_blob_sha": "9be8e0fc9d7dc44a63ba51f503aab85c43983af0"
+        }
+      ]
+    }
+  ]
+}
