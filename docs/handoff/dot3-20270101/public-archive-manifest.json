@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "repository": "xdxd-lab/astra_develop_studio",
+  "snapshot_commit": "58332a14eeb3eee475fdfea837762bfab88b608f",
+  "scope": "2027-01-01 public handoff paths only; includes draft handoff README at snapshot, excludes this manifest and subsequent index update. Existing 3D assets and release attachments have separate indexes.",
+  "count": 127,
+  "bytes": 148183308,
+  "files": [
+    {
+      "path": "docs/archive/dot3-20270101/technical-research/CCGS-v1.3.0-security-zh-TW.md",
+      "size_bytes": 7708,
+      "git_blob_sha": "0fece9b2d1969433daf58fd2c91fef98f4513ea2"
+    },
+    {
+      "path": "docs/archive/dot3-20270101/technical-research/README.md",
+      "size_bytes": 3274,
+      "git_blob_sha": "7af6665bcb09443a0632ffa771bd4ebcd07f11d3"
+    },
+    {
+      "path": "docs/handoff/dot3-20270101/README.md",
+      "size_bytes": 5473,
+      "git_blob_sha": "fc52c6c55431d17635975d5dbf9c646485c4d2fc"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/README.md",
+      "size_bytes": 8053,
+      "git_blob_sha": "bc3861d2b8f7ab48c8ec4c32a57318005e085ea7"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Sand-Surf-Riders/audio.js",
+      "size_bytes": 6236,
+      "git_blob_sha": "486273c5093d0b6af4bc3275d7763f382414e278"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Sand-Surf-Riders/interface.js",
+      "size_bytes": 5002,
+      "git_blob_sha": "f977adb2c1fa72394d7cba3c5783dab280977423"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Sand-Surf-Riders/tour.js",
+      "size_bytes": 2375,
+      "git_blob_sha": "f25b22fc7c748710dc7e9cc4f0a3e6ad0346ffb6"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Sand-Surf-Riders/world.js",
+      "size_bytes": 8768,
+      "git_blob_sha": "fc1af4ba61d4790c08c4dea2b75b2ad462dc4e62"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/accessories.json",
+      "size_bytes": 2036,
+      "git_blob_sha": "685588e67ec47ae9dfc4e04f2c0f5c4c57798a3d"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/audio.js",
+      "size_bytes": 11296,
+      "git_blob_sha": "ea82c347a047ec474e63f20a986290cbcd6c2e78"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/cars.js",
+      "size_bytes": 8780,
+      "git_blob_sha": "00d32018622adf52c02ee9f3e1d4ae803e216322"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/display.js",
+      "size_bytes": 1823,
+      "git_blob_sha": "63e659d99b583abfcc3397ca944b0871aa4b1bb1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/flight.js",
+      "size_bytes": 6031,
+      "git_blob_sha": "9bcc6a66cd3743781fdb3bac5c027d3c2f4b639a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/game-test.json",
+      "size_bytes": 904,
+      "git_blob_sha": "c1caf54d32a6400bcd43a049cb343855b089d95c"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/physics-run.log",
+      "size_bytes": 482,
+      "git_blob_sha": "e2f1a82ffbbda2c2056297324f87d079f3b543f1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/race.js",
+      "size_bytes": 6501,
+      "git_blob_sha": "1218f9160e3558be0fb20429423e8b3d8b17eebe"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/refresh-run.log",
+      "size_bytes": 1984,
+      "git_blob_sha": "625003edd09f7c34acd40f3eaf80e0f0af6d53f8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/verify_physics.mjs",
+      "size_bytes": 1834,
+      "git_blob_sha": "4f38ee50fc4d65ea47bffac73173d4b11a477c9b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/verify_refresh.mjs",
+      "size_bytes": 1886,
+      "git_blob_sha": "2b9f3677181203fad61f1ca1b6000bb17a520ab6"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v10/world.js",
+      "size_bytes": 16169,
+      "git_blob_sha": "90c8c3c58780d4b13876dcacc337dddfab5acf68"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/audio.js",
+      "size_bytes": 11296,
+      "git_blob_sha": "ea82c347a047ec474e63f20a986290cbcd6c2e78"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/cars.js",
+      "size_bytes": 8780,
+      "git_blob_sha": "00d32018622adf52c02ee9f3e1d4ae803e216322"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/display.js",
+      "size_bytes": 1823,
+      "git_blob_sha": "63e659d99b583abfcc3397ca944b0871aa4b1bb1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/flight.js",
+      "size_bytes": 3770,
+      "git_blob_sha": "f33ad83dab0e8db232c166d3050a8aceb7641f58"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/game-test.json",
+      "size_bytes": 778,
+      "git_blob_sha": "522f9d02a05b1d3d526abec1ad6c0b3f7cca4a4e"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/physics-and-refresh.log",
+      "size_bytes": 2466,
+      "git_blob_sha": "355ea23311bbafd78f0b8ef921548d125049c320"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/race.js",
+      "size_bytes": 6501,
+      "git_blob_sha": "1218f9160e3558be0fb20429423e8b3d8b17eebe"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/verify_physics.mjs",
+      "size_bytes": 1834,
+      "git_blob_sha": "4f38ee50fc4d65ea47bffac73173d4b11a477c9b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/verify_refresh.mjs",
+      "size_bytes": 1886,
+      "git_blob_sha": "2b9f3677181203fad61f1ca1b6000bb17a520ab6"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v7/world.js",
+      "size_bytes": 16169,
+      "git_blob_sha": "90c8c3c58780d4b13876dcacc337dddfab5acf68"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/audio.js",
+      "size_bytes": 11296,
+      "git_blob_sha": "ea82c347a047ec474e63f20a986290cbcd6c2e78"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/cars.js",
+      "size_bytes": 8780,
+      "git_blob_sha": "00d32018622adf52c02ee9f3e1d4ae803e216322"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/display.js",
+      "size_bytes": 1823,
+      "git_blob_sha": "63e659d99b583abfcc3397ca944b0871aa4b1bb1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/flight.js",
+      "size_bytes": 4824,
+      "git_blob_sha": "22e22cd63fa307a90f821b1ec679af50cbb3c1d2"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/game-test.json",
+      "size_bytes": 777,
+      "git_blob_sha": "c9bca20290a16887592b659ca1f418f50503afce"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/physics-run.log",
+      "size_bytes": 482,
+      "git_blob_sha": "e2f1a82ffbbda2c2056297324f87d079f3b543f1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/race.js",
+      "size_bytes": 6501,
+      "git_blob_sha": "1218f9160e3558be0fb20429423e8b3d8b17eebe"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/refresh-run.log",
+      "size_bytes": 1984,
+      "git_blob_sha": "625003edd09f7c34acd40f3eaf80e0f0af6d53f8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/verify_physics.mjs",
+      "size_bytes": 1834,
+      "git_blob_sha": "4f38ee50fc4d65ea47bffac73173d4b11a477c9b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/verify_refresh.mjs",
+      "size_bytes": 1886,
+      "git_blob_sha": "2b9f3677181203fad61f1ca1b6000bb17a520ab6"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v8/world.js",
+      "size_bytes": 16169,
+      "git_blob_sha": "90c8c3c58780d4b13876dcacc337dddfab5acf68"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/audio.js",
+      "size_bytes": 11296,
+      "git_blob_sha": "ea82c347a047ec474e63f20a986290cbcd6c2e78"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/cars.js",
+      "size_bytes": 8780,
+      "git_blob_sha": "00d32018622adf52c02ee9f3e1d4ae803e216322"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/display.js",
+      "size_bytes": 1823,
+      "git_blob_sha": "63e659d99b583abfcc3397ca944b0871aa4b1bb1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/flight.js",
+      "size_bytes": 6031,
+      "git_blob_sha": "9bcc6a66cd3743781fdb3bac5c027d3c2f4b639a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/game-test.json",
+      "size_bytes": 904,
+      "git_blob_sha": "15d6da5ca7b8815b7b46407ef746b0d9d3aee05b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/physics-run.log",
+      "size_bytes": 482,
+      "git_blob_sha": "e2f1a82ffbbda2c2056297324f87d079f3b543f1"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/race.js",
+      "size_bytes": 6501,
+      "git_blob_sha": "1218f9160e3558be0fb20429423e8b3d8b17eebe"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/refresh-run.log",
+      "size_bytes": 1984,
+      "git_blob_sha": "625003edd09f7c34acd40f3eaf80e0f0af6d53f8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/verify_physics.mjs",
+      "size_bytes": 1834,
+      "git_blob_sha": "4f38ee50fc4d65ea47bffac73173d4b11a477c9b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/verify_refresh.mjs",
+      "size_bytes": 1886,
+      "git_blob_sha": "2b9f3677181203fad61f1ca1b6000bb17a520ab6"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/core-source/Speed-Legend-v9/world.js",
+      "size_bytes": 16169,
+      "git_blob_sha": "90c8c3c58780d4b13876dcacc337dddfab5acf68"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part001",
+      "size_bytes": 524288,
+      "git_blob_sha": "2da04b3ef83426dbc81b9651cb2e47668862825b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part002",
+      "size_bytes": 524288,
+      "git_blob_sha": "2f5d2d2cbaabe7741fad67e8879c21346ebe37c3"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part003",
+      "size_bytes": 524288,
+      "git_blob_sha": "6e1207bdbee7adb4b4e6e8f17ada095ac5956a20"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part004",
+      "size_bytes": 524288,
+      "git_blob_sha": "f9c391c2fff715bf0fcfd3a91b64ec98a2b94f55"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part005",
+      "size_bytes": 524288,
+      "git_blob_sha": "fcfc668ccfc137ba125636fabdb4a03cad875636"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part006",
+      "size_bytes": 524288,
+      "git_blob_sha": "1d7eda84abb863d0e0cf8aa04227fc96018cac12"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part007",
+      "size_bytes": 524288,
+      "git_blob_sha": "bba10dee813389da441aa9d51feeb470c893c328"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part008",
+      "size_bytes": 524288,
+      "git_blob_sha": "bd4f0f923e40c53e4654c8800f029292987e01fa"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part009",
+      "size_bytes": 524288,
+      "git_blob_sha": "462b6294e3ffe83ba75b73eca1585b0149cf574c"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part010",
+      "size_bytes": 524288,
+      "git_blob_sha": "52cc85ce90500686fa823722aba542595b60c630"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part011",
+      "size_bytes": 524288,
+      "git_blob_sha": "df3d9c4b22b271f87427a13c21360308b3e7bcf8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part012",
+      "size_bytes": 524288,
+      "git_blob_sha": "1507298bc34584b9290e872335c34f6ce5a82b03"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part013",
+      "size_bytes": 524288,
+      "git_blob_sha": "518732ba8ec7a09c5bc4893960f2d20ceee31067"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part014",
+      "size_bytes": 524288,
+      "git_blob_sha": "dc00471fc537515db2988668f962e781de3d0edb"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part015",
+      "size_bytes": 524288,
+      "git_blob_sha": "76e0ea102000c3f66e8c1d7c8cc6539a469d05d8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part016",
+      "size_bytes": 524288,
+      "git_blob_sha": "3f16b07fa1d05e060703c774c69a3be1c2152bb2"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part017",
+      "size_bytes": 524288,
+      "git_blob_sha": "e4e6e3cd2c83e1a17793d49269a3d0de80cfa9d5"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part018",
+      "size_bytes": 524288,
+      "git_blob_sha": "2628fd2ee464d11d1a987c39dbfd68e356343b65"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part019",
+      "size_bytes": 524288,
+      "git_blob_sha": "d145b056ccfe2d4d510626d4929393c47c56298c"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part020",
+      "size_bytes": 524288,
+      "git_blob_sha": "53798ecd9b19fa581c76c78d32ceecc114dc79df"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part021",
+      "size_bytes": 524288,
+      "git_blob_sha": "34d41e2f7b7d60acd1781118f1c8c7574f4f9084"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part022",
+      "size_bytes": 524288,
+      "git_blob_sha": "7a9ae4e26a1bca4e4d212b832b25fefd9bb15c8a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part023",
+      "size_bytes": 524288,
+      "git_blob_sha": "97c7cc49e7805f67be4a41644300701d6d660779"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part024",
+      "size_bytes": 524288,
+      "git_blob_sha": "39cdba8a746c4e1a2c3044d3d7946b32a0a83e4a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part025",
+      "size_bytes": 524288,
+      "git_blob_sha": "5bd412d45aa2cfdbc12758f2508fcdbc0ce3956a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part026",
+      "size_bytes": 524288,
+      "git_blob_sha": "24f7fe59caf3a15afac6710647c374e404805b07"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part027",
+      "size_bytes": 524288,
+      "git_blob_sha": "bebb38d69b39e4a554b5597ac1d8ddcc2d351beb"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part028",
+      "size_bytes": 524288,
+      "git_blob_sha": "091b13def92aa49c58c7fae0799fe2c642ea118d"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part029",
+      "size_bytes": 524288,
+      "git_blob_sha": "692c0517933fc276e94ac8fe1bfd619330d1c18e"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/character-variants/sand-surf-original/Sand-Surf-Studio.zip.part030",
+      "size_bytes": 91755,
+      "git_blob_sha": "7c5b935fe674e07e20c2ee512c47a7b707dd0376"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/existing-games.md",
+      "size_bytes": 12721,
+      "git_blob_sha": "60a2969cbd786062eadb721de319f3bf57eb76c9"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Golden-Wind-Course-Map.png",
+      "size_bytes": 293716,
+      "git_blob_sha": "cb955afbafd77485342cab375b2676b9cbf32d4e"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Golden-Wind-Dune-Trial-Source.zip",
+      "size_bytes": 1097204,
+      "git_blob_sha": "86afff90ac95fe69232a289de903137e7b60f1a8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Golden-Wind-Dune-Trial.html",
+      "size_bytes": 833114,
+      "git_blob_sha": "52baf36ffebb08aa7c55d1bdc38f5a6bedf1b566"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Golden-Wind-Six-Views.jpg",
+      "size_bytes": 358952,
+      "git_blob_sha": "36913c95cc658615e88bec42078ebb766f98748d"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Kestrel-R07-8x.png",
+      "size_bytes": 1469192,
+      "git_blob_sha": "01405e39e1a07c5c77de2f9f471c0f8eaf4bc764"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Kestrel-R07-Blender.zip",
+      "size_bytes": 4481627,
+      "git_blob_sha": "f96d806f1fbf750736683c5bf70d0a5cab7b7f2b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/README.md",
+      "size_bytes": 6175,
+      "git_blob_sha": "dcb9338a17cd7341c047aef6849cd2c7c87ea186"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/SHA256SUMS.txt",
+      "size_bytes": 1786,
+      "git_blob_sha": "7b95b47b1473d1dc7d425fef43dbc9dcdcf8d89f"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/SITE-HISTORY-SHA256SUMS.txt",
+      "size_bytes": 298,
+      "git_blob_sha": "2373fb959762f54d726677fd90dd8fca0be40505"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/SITE-HISTORY.md",
+      "size_bytes": 2124,
+      "git_blob_sha": "f65a5df6e864f2124e5faa20565ab83d536fa6a8"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-Source.zip",
+      "size_bytes": 11727532,
+      "git_blob_sha": "d5789c128d6464fdeb12936e202dffef71a2d8d5"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-early-02232ed0.html",
+      "size_bytes": 2586303,
+      "git_blob_sha": "0bc176a9bf0b0f5ed66c86f5aa216f0b94b5893a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-early-31cd5c1e.html",
+      "size_bytes": 2586069,
+      "git_blob_sha": "f963429f1a0405eb06adc4cb1cba90af4a217618"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-Source.zip.part01",
+      "size_bytes": 6291456,
+      "git_blob_sha": "19a7767d9fc8ba5711068750081c2b605cada877"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-Source.zip.part02",
+      "size_bytes": 6291456,
+      "git_blob_sha": "8c79df72830b69d0b660dbe2f9d8d01b88cc0421"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-Source.zip.part03",
+      "size_bytes": 6291456,
+      "git_blob_sha": "7fe7e1d7ca77116b5b2229f79d7cdc7ad4df4bf3"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-Source.zip.part04",
+      "size_bytes": 6291456,
+      "git_blob_sha": "b9b39110f4f458950211167346509096ab8458ee"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-Source.zip.part05",
+      "size_bytes": 5320830,
+      "git_blob_sha": "03b85695becea8e49ea5827c42caab2137674ebb"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6-earlier-site.html",
+      "size_bytes": 12474473,
+      "git_blob_sha": "54c67cc2a3871af07b7959baa314e7f1a691f47a"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend-v6.html",
+      "size_bytes": 12476781,
+      "git_blob_sha": "9e1279105b38d24eb1f0f450530d75026f4e8a8f"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Speed-Legend.html",
+      "size_bytes": 2586304,
+      "git_blob_sha": "b30e889f8f3b19f817ab2b20b2ee4310fc98e216"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Star-Tide-Course-Map.png",
+      "size_bytes": 109153,
+      "git_blob_sha": "8f5a197cd0e5496f040cfc3de24b9334740bede2"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Star-Tide-Crystal-Circuit-Source.zip",
+      "size_bytes": 698272,
+      "git_blob_sha": "5177cc8646fa2d1efa64d993bafd747ccca3cfab"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Star-Tide-Crystal-Circuit.html",
+      "size_bytes": 866301,
+      "git_blob_sha": "9cb61165850731a82cd7c77026bdb259bfae40d3"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/Star-Tide-Scenes.jpg",
+      "size_bytes": 316290,
+      "git_blob_sha": "2a685cb975667664afec0b9214a41ea06506a59c"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/manifest.json",
+      "size_bytes": 5182,
+      "git_blob_sha": "3ff94a2efe095e426aeabf2f2603249d1b818dda"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/racing/restore-v6.py",
+      "size_bytes": 716,
+      "git_blob_sha": "4bda4640b621ec03cfe7cb5fa280d8969e8fad04"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/README.md",
+      "size_bytes": 3570,
+      "git_blob_sha": "2dbe452c50e743d90b4f5b846c3d8e3d1a896fc0"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/SkyPost.html",
+      "size_bytes": 7293129,
+      "git_blob_sha": "762c12a017aa027d81beb5ee602d66221241140b"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/SkyPost.png",
+      "size_bytes": 810561,
+      "git_blob_sha": "9be8e0fc9d7dc44a63ba51f503aab85c43983af0"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/manifest.json",
+      "size_bytes": 2821,
+      "git_blob_sha": "7a367431781e9e2121ab9cdae1be3044e52d4fc3"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-000",
+      "size_bytes": 4194288,
+      "git_blob_sha": "90a39491a421b0c3e0b80edd034f3b1920554ded"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-001",
+      "size_bytes": 4194288,
+      "git_blob_sha": "867a1acc2c6547f4dda13aa3df4256eb3f65648f"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-002",
+      "size_bytes": 4194288,
+      "git_blob_sha": "c76ceaa63d3b85af8e76454d3a5a2e14c52c9901"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-003",
+      "size_bytes": 4194288,
+      "git_blob_sha": "ee0b59bd261a26053ba8e5284016ba20eaed6b67"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-004",
+      "size_bytes": 4194288,
+      "git_blob_sha": "3905b7f45f91c7e41821dbb46fe1d756c56dfdba"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Preview.mp4.part-005",
+      "size_bytes": 2502669,
+      "git_blob_sha": "92d459d7b54ccfbd0db5757c9e2a1597fdb18193"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Studio.zip.part-000",
+      "size_bytes": 4194288,
+      "git_blob_sha": "0d4e71b0192be7b129699b6ba888549c4e3ad214"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Studio.zip.part-001",
+      "size_bytes": 4194288,
+      "git_blob_sha": "3ea015ded2f2505dcede3a8297c87fb8166c358f"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Studio.zip.part-002",
+      "size_bytes": 4194288,
+      "git_blob_sha": "cd42f4e874facf1627c2e964ee8301ec59821535"
+    },
+    {
+      "path": "game_studio/archive/dot3-20270101/skypost/parts/SkyPost-Studio.zip.part-003",
+      "size_bytes": 2947966,
+      "git_blob_sha": "97d244c1969bb81858fd211d21b4a5d21b3e32af"
+    },
+    {
+      "path": "video_studio/archive/dot3-20270101/README.md",
+      "size_bytes": 7514,
+      "git_blob_sha": "c7f567c0fce0a122231fe8ac421b80129198218a"
+    },
+    {
+      "path": "video_studio/archive/dot3-20270101/inventory.json",
+      "size_bytes": 8790,
+      "git_blob_sha": "97740c977e295c987365f6ef47555f09c61930ec"
+    },
+    {
+      "path": "video_studio/archive/dot3-20270101/teamwork.md",
+      "size_bytes": 2974,
+      "git_blob_sha": "df8ea0ec1eb508b833db8e5a8446dd0c2790600d"
+    }
+  ]
+}
