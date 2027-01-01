@@ -1,0 +1,263 @@
+{
+  "snapshot": "8c71eca26f76d49868e5bb2602859e26ab5cb865",
+  "scope": "video_studio files",
+  "count": 51,
+  "total_bytes": 71470279,
+  "files": [
+    {
+      "path": "video_studio/README.md",
+      "size": 2179,
+      "git_blob_sha": "7b2b347a607ab9a3a6fad592d80f2a0a4d515f9b"
+    },
+    {
+      "path": "video_studio/archive/2026-11-12-last-starlight/Last_Starlight_Legacy_1080p.mp4",
+      "size": 10435819,
+      "git_blob_sha": "7108428e058ece4cfa6bf35c4b3b99e8e98616bd"
+    },
+    {
+      "path": "video_studio/archive/2026-11-12-last-starlight/README.md",
+      "size": 496,
+      "git_blob_sha": "1df356a879b35eefcba4fd5dc8582f41f63525a7"
+    },
+    {
+      "path": "video_studio/archive/2026-11-12-last-starlight/original-score.flac",
+      "size": 1596586,
+      "git_blob_sha": "a52aa984e5e0a3dd5938b8721b5645ed0cafe17b"
+    },
+    {
+      "path": "video_studio/archive/2026-11-12-last-starlight/story.zh-TW.txt",
+      "size": 1012,
+      "git_blob_sha": "ec0669b175456d6539ff919ee597ca0a547c8b60"
+    },
+    {
+      "path": "video_studio/archive/2026-11-12-last-starlight/subtitles.zh-TW.ass",
+      "size": 2063,
+      "git_blob_sha": "af47309e0c2f7cd439e9ab303f2a7da8868be9eb"
+    },
+    {
+      "path": "video_studio/archive/2026-11-13-desert-light-test/README.md",
+      "size": 404,
+      "git_blob_sha": "230bd66060bcaa28446ef9098729a0d0449d6208"
+    },
+    {
+      "path": "video_studio/archive/2026-11-13-desert-light-test/desert-light-test.zip",
+      "size": 5517086,
+      "git_blob_sha": "193eb33770747ca7e3f0557d12912b841698232d"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/README.md",
+      "size": 429,
+      "git_blob_sha": "6d95593d9f8ae33ceb733b3845e2cf5821953565"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/asset-source/ancient-city.blend",
+      "size": 1918328,
+      "git_blob_sha": "1671c65a7665dc74cb1662e29d2d5c873a575ca9"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/asset-source/arch.glb",
+      "size": 40232,
+      "git_blob_sha": "3b92e582f2033f412a43d6b5818eebff046babfe"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/asset-source/build_assets.py",
+      "size": 3244,
+      "git_blob_sha": "da58e13528a425a0a1ff3aae3ce596e197e66beb"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/asset-source/city.glb",
+      "size": 454492,
+      "git_blob_sha": "1ee5ea86b7ef18dae758871beebe68b39f4172c7"
+    },
+    {
+      "path": "video_studio/archive/2026-desert-sword-flight/asset-source/desert-architecture.blend",
+      "size": 633312,
+      "git_blob_sha": "78717dcc7da745883e80427fc5536942b5087270"
+    },
+    {
+      "path": "video_studio/archive/README.md",
+      "size": 840,
+      "git_blob_sha": "585f4d30e2fa93e43d8f4dc441f98301210e3850"
+    },
+    {
+      "path": "video_studio/artwork/Starlight_360_Viewfinder.jpg",
+      "size": 440320,
+      "git_blob_sha": "c40fedfb415c64b5004ebd14561e94cc307a3478"
+    },
+    {
+      "path": "video_studio/artwork/Starlight_360_equirectangular.jpg",
+      "size": 1756417,
+      "git_blob_sha": "d48b74bcc768d686621dce026f2b5cf5246db217"
+    },
+    {
+      "path": "video_studio/artwork/Starlight_Crossing_4K_Poster.jpg",
+      "size": 3724277,
+      "git_blob_sha": "9e7f119e80cfca3579941ba872b1aedb57cc1196"
+    },
+    {
+      "path": "video_studio/artwork/Starlight_Crossing_Breakdown.jpg",
+      "size": 612140,
+      "git_blob_sha": "4f1f74a01dc9b20676e0c4375ecb9c796a78e30c"
+    },
+    {
+      "path": "video_studio/artwork/starlight_stargate.glb",
+      "size": 1111856,
+      "git_blob_sha": "2bc801f0e9bdbf9fcac72c576b86beb12cc42f07"
+    },
+    {
+      "path": "video_studio/docs/project-guide.zh-TW.md",
+      "size": 2418,
+      "git_blob_sha": "881ac7d02bdf5114ccd0badb0fa327ca3a29f46d"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/README.md",
+      "size": 1269,
+      "git_blob_sha": "a85d0d8bb0d85da8f878413be2c2b6bb53ea6cf9"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/artwork/Golden_Wind_Poster.jpg",
+      "size": 1288769,
+      "git_blob_sha": "0ecaa4f095d773b857ad02fb58ea0660b0d6943c"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/docs/six-shots.jpg",
+      "size": 462990,
+      "git_blob_sha": "67b139c4d490549e214a5c6e946b0e2acb6868b2"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/docs/制作與交接.md",
+      "size": 2397,
+      "git_blob_sha": "4fc55b91851175485190558e0017b8bb987d9c19"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/media/Golden_Wind_1440p.mp4",
+      "size": 11287669,
+      "git_blob_sha": "d116925952a23dfb83b20b8ca1e9f81f62ed52b3"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/Riders_of_the_Golden_Wind.blend",
+      "size": 6146210,
+      "git_blob_sha": "11c70d309d99a11ea9caea4e1f9e30974a795235"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/build_world.py",
+      "size": 17307,
+      "git_blob_sha": "6da641c4fd044b2a1523bbda94b989ab62b04a86"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/characters.py",
+      "size": 13856,
+      "git_blob_sha": "38fa6201d808365bcd0630db3c089a5ea447edef"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/finish.sh",
+      "size": 1413,
+      "git_blob_sha": "27f3374825af5f6ef0374090dd453b3f46e4a400"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/render.py",
+      "size": 1453,
+      "git_blob_sha": "a671f94178859aea857cf74ed2ce15f341bd867f"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/repair_cameras.py",
+      "size": 5893,
+      "git_blob_sha": "33864b51bd44f329c2488a96975fc576f0f183f3"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/score.py",
+      "size": 3524,
+      "git_blob_sha": "37ea0d506b4cb7e01fb032d0cbdc08582e6c1ed6"
+    },
+    {
+      "path": "video_studio/projects/golden-wind/source/titles.ass",
+      "size": 1398,
+      "git_blob_sha": "3d74104af03cba7a52cfed1f2505bb5d72e6c570"
+    },
+    {
+      "path": "video_studio/release/Starlight_360_Turn.mp4",
+      "size": 4073399,
+      "git_blob_sha": "6af5abf89e2d6ee06d366642ba766480b696aa0c"
+    },
+    {
+      "path": "video_studio/release/Starlight_Crossing_Master.mp4",
+      "size": 10675877,
+      "git_blob_sha": "1d1222a1fdcdca96ec6005a317d9ea82c4da00c3"
+    },
+    {
+      "path": "video_studio/source/blender/Starlight_Crossing.blend",
+      "size": 3968639,
+      "git_blob_sha": "a7467c171af517da73480655ccdb2599b698adda"
+    },
+    {
+      "path": "video_studio/source/blender/Starlight_Ignition.blend",
+      "size": 5246399,
+      "git_blob_sha": "ad70fc96c515e5772f97b1fc5dd941ead3ece55e"
+    },
+    {
+      "path": "video_studio/source/pipeline/cover.py",
+      "size": 409,
+      "git_blob_sha": "063c38523d10936cda54860b7e41558f31a58962"
+    },
+    {
+      "path": "video_studio/source/pipeline/export_gate.py",
+      "size": 1983,
+      "git_blob_sha": "e5865e496115d3eafc2a1bcbf74c174fc1a9426a"
+    },
+    {
+      "path": "video_studio/source/pipeline/master.sh",
+      "size": 1437,
+      "git_blob_sha": "f665fa439c8132f019c3e83e0825d067594cbe80"
+    },
+    {
+      "path": "video_studio/source/pipeline/pano_sweep.sh",
+      "size": 613,
+      "git_blob_sha": "0d86e7286171532ce086ec5c894d9ac4cf90c75d"
+    },
+    {
+      "path": "video_studio/source/pipeline/pano_test.py",
+      "size": 4280,
+      "git_blob_sha": "bbba0d96a54c676bbae7a3d5b469fdeff89304e2"
+    },
+    {
+      "path": "video_studio/source/pipeline/panorama_proof.sh",
+      "size": 1386,
+      "git_blob_sha": "305ebff88f17e7a5d41d87e1dd0566fcbd9d6169"
+    },
+    {
+      "path": "video_studio/source/pipeline/poster.py",
+      "size": 1121,
+      "git_blob_sha": "605516ff41ff98f448279d96b0e3b835cf400768"
+    },
+    {
+      "path": "video_studio/source/pipeline/render.py",
+      "size": 842,
+      "git_blob_sha": "d3b6cc5c2e864b07232a60975007a2a705ff09f1"
+    },
+    {
+      "path": "video_studio/source/pipeline/score.py",
+      "size": 1980,
+      "git_blob_sha": "e74567fb7e9a8436b9f3fde96fffd13c24f9c243"
+    },
+    {
+      "path": "video_studio/source/pipeline/score_master.py",
+      "size": 996,
+      "git_blob_sha": "c5520748e6909352221917ad9f5ffbd019c51853"
+    },
+    {
+      "path": "video_studio/source/pipeline/sweep.py",
+      "size": 361,
+      "git_blob_sha": "c25b3158207dcf349c4959fcd3a09e59d8b24907"
+    },
+    {
+      "path": "video_studio/source/pipeline/titles_master.ass",
+      "size": 1234,
+      "git_blob_sha": "500a835280b2a532237d8d8cbe2aa24949660834"
+    },
+    {
+      "path": "video_studio/source/pipeline/validate_scene.py",
+      "size": 1225,
+      "git_blob_sha": "159675828bde1c6656fc0f88a83678f4ce5b3765"
+    }
+  ]
+}
