@@ -1,0 +1,23 @@
+{
+  "route_m": 2224.611641459916,
+  "lap_count": 2,
+  "physics_hz": 240,
+  "race": {
+    "seconds": 87.93750000000219,
+    "lapSeconds": [
+      46.70833333334354,
+      41.22916666665865
+    ],
+    "steps": 21105,
+    "rank": 1
+  },
+  "max_kmh": 264.11839609143897,
+  "maxRpm": 8399.999999989808,
+  "maxGear": 6,
+  "maxSiren": 0.9993820602833365,
+  "minNitro": 0.006824999999994375,
+  "braking_verified": true,
+  "impact_events": 19,
+  "pass_events": 6,
+  "reset_verified": true
+}

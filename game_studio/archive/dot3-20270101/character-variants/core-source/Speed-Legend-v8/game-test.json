@@ -1,0 +1,44 @@
+{
+  "synthetic_renderer": true,
+  "rates": {
+    "60": {
+      "steps": 240,
+      "speed": 33.031632073371355,
+      "stepsPerFrame": [
+        4
+      ]
+    },
+    "90": {
+      "steps": 240,
+      "speed": 33.031632073371355,
+      "stepsPerFrame": [
+        2,
+        3
+      ]
+    },
+    "120": {
+      "steps": 240,
+      "speed": 33.031632073371355,
+      "stepsPerFrame": [
+        2
+      ]
+    }
+  },
+  "bench": {
+    "high": 47194,
+    "base": 14802,
+    "draws": 14
+  },
+  "projectStats": {
+    "checks": 17544,
+    "maxX": 0.2791469579083447,
+    "maxY": 0.14628836566260994,
+    "minY": -0.7240008010558391
+  },
+  "drawCount": 1110,
+  "mirrors": 0,
+  "geometryBuffers": 60,
+  "validatedTriangles": 133794,
+  "tourFreezesRace": true,
+  "pauseFreezesRace": true
+}

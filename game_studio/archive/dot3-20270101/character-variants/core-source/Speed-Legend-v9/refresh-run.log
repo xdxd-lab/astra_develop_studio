@@ -1,0 +1,111 @@
+{
+  "results": [
+    {
+      "hz": 60,
+      "frames": 1200,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 3.7481129311345285e-13
+    },
+    {
+      "hz": 90,
+      "frames": 1800,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 5.684341886080801e-13
+    },
+    {
+      "hz": 120,
+      "frames": 2400,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 4.938272013532696e-13
+    },
+    {
+      "hz": 144,
+      "frames": 2880,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 5.186961971048731e-13
+    },
+    {
+      "hz": 59.94,
+      "frames": 1199,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 2.3447910280083306e-13
+    },
+    {
+      "hz": "jitter",
+      "frames": 925,
+      "steps": 4800,
+      "metres": 803.3869646205044,
+      "maxResidual": 3.907985046680551e-14
+    }
+  ],
+  "caps": [
+    {
+      "hz": 60,
+      "target": 0,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 60,
+      "target": 60,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 60,
+      "target": 90,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 60,
+      "target": 120,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 90,
+      "target": 0,
+      "drawsPerSecond": 90
+    },
+    {
+      "hz": 90,
+      "target": 60,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 90,
+      "target": 90,
+      "drawsPerSecond": 90
+    },
+    {
+      "hz": 90,
+      "target": 120,
+      "drawsPerSecond": 90
+    },
+    {
+      "hz": 120,
+      "target": 0,
+      "drawsPerSecond": 120
+    },
+    {
+      "hz": 120,
+      "target": 60,
+      "drawsPerSecond": 60
+    },
+    {
+      "hz": 120,
+      "target": 90,
+      "drawsPerSecond": 90
+    },
+    {
+      "hz": 120,
+      "target": 120,
+      "drawsPerSecond": 120
+    }
+  ],
+  "cappedSteps": 48,
+  "portableCeilingPixels": 1180000,
+  "device": "Synthetic frame timing only, not phone FPS."
+}
