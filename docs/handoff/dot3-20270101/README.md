@@ -45,4 +45,13 @@
 | SkyPost 原創遊戲 | [完整原始版](https://github.com/xdxd-lab/astra_develop_studio/tree/abe1ef0372e45c02646803e8b86f14c93a893aa0/game_studio/archive/dot3-20270101/skypost) | HTML、PNG、ZIP、MP4 原件共 47,108,629 bytes；14 個 Git 檔，分段可無損還原 |
 | 技術研究 | [technical-research](https://github.com/xdxd-lab/astra_develop_studio/tree/f9cc113f05d81635c52a4b9a527569a2f3c289bd/docs/archive/dot3-20270101/technical-research) | CCGS 原始安全報告，Linux VMPal、Tart/Skydive、DOS 存檔研究筆記 |
 
-賽車原型的補存仍在進行；以各子目錄最終清單及固定提交版本為準。
+| 賽車原型 | [racing](https://github.com/xdxd-lab/astra_develop_studio/tree/58332a14eeb3eee475fdfea837762bfab88b608f/game_studio/archive/dot3-20270101/racing) · [網站歷史版本](https://github.com/xdxd-lab/astra_develop_studio/blob/58332a14eeb3eee475fdfea837762bfab88b608f/game_studio/archive/dot3-20270101/racing/SITE-HISTORY.md) | 17 個原始交付物，85,447,937 bytes；初版、v6、星潮、六向遺跡及另外找回的三份歷史 HTML |
+| 魔法飛劍及沙漠衝浪 | [character-variants](https://github.com/xdxd-lab/astra_develop_studio/blob/708e522e21ae3d6cbae8436cb9cedf337b732c63/game_studio/archive/dot3-20270101/character-variants/README.md) | 79 個新增路徑：原創無騎手版原始 ZIP、48 份可重用核心程式與 QA；涉及第三方角色的 17 個原件另保留個人離線備份 |
+
+## 完成狀況與復原
+
+- 本輪公開封存固定快照 [58332a14](https://github.com/xdxd-lab/astra_develop_studio/tree/58332a14eeb3eee475fdfea837762bfab88b608f) 內共有 **127 個交接路徑、148,183,308 bytes**（含當時索引；不含其後新增的清冊與索引文字）。[逐檔 Git blob SHA、大小與路徑清冊](public-archive-manifest.json) 可供日後比對。205 個 3D 版、既存影片與既有遊戲 Release 另有固定索引，不重複算入此數字。
+- 下載原創獨立 HTML 後可在支援 JavaScript 的瀏覽器開啟；GitHub 原始碼頁不是遊戲執行環境。分段 ZIP、MP4 依各子目錄 README 順序合併並比對整檔 SHA-256，之後才解壓或播放。上述資料是既有原件、歷史可重用片段或明確標示的研究紀錄，並非重新發布新版。
+- 《極速傳說》v2–v5 沒有獨立的可確認版號與 Blender 原始包；已保留實際找到的三個原始舊 HTML，不把歷史站點保存次序冒充遊戲版本。
+- 完整第三方角色造型的私人試作、波啵私人美術來源、Teamwork 第一集成片及授權不明的第三方攻略等保留在私人來源，不重新發到公庫；Teamwork 第二集已有公開 Release。未恢復明確捨棄的成果。通訊接力測試輪次及對話不在本封存範圍。
+- 公開交接不更動現有遊戲正式版、舊素材、工作單認領狀態或其他成員的任務。累積的原件與驗證紀錄可由新接手者逐一查驗；未重新量測實體裝置效能。
