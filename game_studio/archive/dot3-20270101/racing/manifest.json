@@ -1,0 +1,139 @@
+{
+  "archive_date": "2027-01-01",
+  "source": "Original delivered Library artifacts, byte-preserved",
+  "files": [
+    {
+      "name": "Star-Tide-Course-Map.png",
+      "size": 109153,
+      "sha256": "d6dd92a89b6d11ca978f131f4e5b05278d8d112e2c575027c4a371316e1435cb",
+      "git_blob_sha": "8f5a197cd0e5496f040cfc3de24b9334740bede2",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Star-Tide-Crystal-Circuit-Source.zip",
+      "size": 698272,
+      "sha256": "ac248375d9894fb84a4347082b8dec152a8c01c0cb739f3cba6e9bd10415ba9d",
+      "git_blob_sha": "5177cc8646fa2d1efa64d993bafd747ccca3cfab",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Star-Tide-Crystal-Circuit.html",
+      "size": 866301,
+      "sha256": "313364943b72b205375f15cf5c009ed9eb37ff2b2bbb32d7b5a1373430cba97f",
+      "git_blob_sha": "9cb61165850731a82cd7c77026bdb259bfae40d3",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Star-Tide-Scenes.jpg",
+      "size": 316290,
+      "sha256": "51393d2aa76a0dd1837644ded6943661504fd88cefa77c70301c8609fa2f7021",
+      "git_blob_sha": "2a685cb975667664afec0b9214a41ea06506a59c",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Golden-Wind-Six-Views.jpg",
+      "size": 358952,
+      "sha256": "29755c293633675b9ec1b8139bc57747d19b7fcad954411b08736208e2686afd",
+      "git_blob_sha": "36913c95cc658615e88bec42078ebb766f98748d",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Golden-Wind-Course-Map.png",
+      "size": 293716,
+      "sha256": "6440924097efdf244369fac7b6628ab0e61c54c03db3da373ca8bb102cb6ef0d",
+      "git_blob_sha": "cb955afbafd77485342cab375b2676b9cbf32d4e",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Golden-Wind-Dune-Trial-Source.zip",
+      "size": 1097204,
+      "sha256": "7a09ccd7fa0cbdee1af10f06acee3e5e001990636cbd5643ccc96bad808223fa",
+      "git_blob_sha": "86afff90ac95fe69232a289de903137e7b60f1a8",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Golden-Wind-Dune-Trial.html",
+      "size": 833114,
+      "sha256": "449a28826d98ca04db883a81b55e3c5e8b106d22de7cb0a6def8943764b29aa6",
+      "git_blob_sha": "52baf36ffebb08aa7c55d1bdc38f5a6bedf1b566",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend.html",
+      "size": 2586304,
+      "sha256": "d090c60d5ff4785d6a7f064e893a28d147fe5b3c2b0089f90b12f34b27b9d110",
+      "git_blob_sha": "b30e889f8f3b19f817ab2b20b2ee4310fc98e216",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Kestrel-R07-8x.png",
+      "size": 1469192,
+      "sha256": "c6745e57fec729c95d115442ed1aba3dcf59ec4902ce34951bddfaa1f0056374",
+      "git_blob_sha": "01405e39e1a07c5c77de2f9f471c0f8eaf4bc764",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Kestrel-R07-Blender.zip",
+      "size": 4481627,
+      "sha256": "aadf01d9e1c2ba3b03569a7ea10e75ec4ab0b0109c934706531049b39efe33f9",
+      "git_blob_sha": "f96d806f1fbf750736683c5bf70d0a5cab7b7f2b",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-Source.zip",
+      "size": 11727532,
+      "sha256": "de2ee5cce8b66bca3bc640bd563c117773e495b6e42ebc7833d6133e7ff08b85",
+      "git_blob_sha": "d5789c128d6464fdeb12936e202dffef71a2d8d5",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6.html",
+      "size": 12476781,
+      "sha256": "c0a44435edae485fe818b654b8f7478cf8d06796a6daea3306691020dc2290c3",
+      "git_blob_sha": "9e1279105b38d24eb1f0f450530d75026f4e8a8f",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip",
+      "size": 30486654,
+      "sha256": "f4434424ab60eaa2b33a104fcf072fbed0b4188281050b369ac08adb7fea7040",
+      "git_blob_sha": "396d99da80361a93a20db7f113d14e2465534e5b",
+      "storage": "reassembled from part01..05"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip.part01",
+      "size": 6291456,
+      "sha256": "a3c118d65f8a18f5ae687c05076a06c0883aab45402b44da722dfb3a6506972a",
+      "git_blob_sha": "19a7767d9fc8ba5711068750081c2b605cada877",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip.part02",
+      "size": 6291456,
+      "sha256": "5cac80ee5430242660f5f239eb38f96599d275f22165823e39b13581900ed3e4",
+      "git_blob_sha": "8c79df72830b69d0b660dbe2f9d8d01b88cc0421",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip.part03",
+      "size": 6291456,
+      "sha256": "81bf019e3ca1b94f2111b8c50d397327396eecbf8b1dd7b645083ebef36c41b3",
+      "git_blob_sha": "7fe7e1d7ca77116b5b2229f79d7cdc7ad4df4bf3",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip.part04",
+      "size": 6291456,
+      "sha256": "21dcd48f9222f8ae2c3c58bf8dd98b7539622ea5979f1e0c8ceabcb88d76dc3a",
+      "git_blob_sha": "b9b39110f4f458950211167346509096ab8458ee",
+      "storage": "direct git blob"
+    },
+    {
+      "name": "Speed-Legend-v6-Source.zip.part05",
+      "size": 5320830,
+      "sha256": "dc6c29cab503740f84c95f115f090424f6b0647fd5b570e048bf66605b2c5fea",
+      "git_blob_sha": "03b85695becea8e49ea5827c42caab2137674ebb",
+      "storage": "direct git blob"
+    }
+  ]
+}
